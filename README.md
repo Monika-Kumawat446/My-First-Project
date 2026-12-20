@@ -1,2 +1,3 @@
 # My-First-Project
-My first GitHub project
+This is my first GitHub project.
+Created using VS Code and GitHub Desktop.
